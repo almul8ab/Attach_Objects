@@ -4,7 +4,7 @@ local hsoIsEditorMode = false
 local hsoSelectedObjects = {}
 local hsoReferenceObject = nil
 local hsoAttachedGroups = {}
-local hsoEditorResource = getResourceFromName("editor")
+local hsoEditorResource = getResourceFromName("editor_main")
 
 local hsoTextSettings = {
     color = tocolor(255, 255, 255, 255),
@@ -401,4 +401,5 @@ addEventHandler("onClientElementDataChange", root, function(dataName)
     if getElementType(source) == "object" and (dataName == "position" or dataName == "rotation") then
         hsoHandleObjectMove(source)
     end
+
 end)
