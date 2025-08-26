@@ -1,0 +1,5 @@
+<meta>
+    <info author="Hussein Ali" description="Attach Objects" version="1.0" type="script" />
+    <script src="hso_c.lua" type="client"  cache="false"/>
+    <script src="hso_s.lua" type="server" />
+</meta>
